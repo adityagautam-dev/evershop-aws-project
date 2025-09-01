@@ -29,3 +29,8 @@ cypress
 .prettierignore
 .prettierrc
 mysqlToPostgres.js
+.env
+# Configuration with secrets
+ecosystem.config.cjs
+config/local.json
+config/default.json
